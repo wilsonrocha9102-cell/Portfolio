@@ -13,7 +13,7 @@ description: >- # Não remova esta linha
   sistemas eletromecânicos, modelagem 3D e manutenção industrial.
 
 # Coloque sua foto na pasta /assets/images/profile-image/ e ajuste o nome do arquivo abaixo
-profile_image: ./assets/images/profile-image/avatar.jpeg
+profile_image: ./assets/images/profile-image/Retrato profissional em escritório moderno.png
 
 # Link do seu currículo
 # Coloque o PDF na pasta /assets/resume/ ou cole o link público do Google Drive
@@ -22,7 +22,7 @@ resume-url: /assets/resume/Curriculo_Wilson_Rocha.pdf
 # Links externos (deixe em branco os que você não quiser mostrar)
 external-links:
   linkedin: wilson-rosa-da-rocha-840153337
-  github: SEU_USUARIO_GITHUB # <-- Troque pelo seu usuário do GitHub
+  github: wilsonrocha9102-cell # <-- Troque pelo seu usuário do GitHub
   stackoverflow:
   medium:
   x-twitter:
