@@ -1,40 +1,39 @@
-# Welcome to Jekyll!
+# Configuração Principal do Portfólio (Jekyll)
 
-# Main Page Setup
-title: Wilson Rocha | Engenharia Mecânica # Aparece na aba do navegador
+# Título na aba do navegador
+title: Wilson Rocha | Engenharia Mecânica
 
-# Hero Section
+# Seção Principal (Hero)
 name: Wilson Rosa da Rocha
 headline: Graduando em Engenharia Mecânica | Projetos, Processos e Manutenção
-description: >- # Não remova esta linha
-  Graduando em Engenharia Mecânica pela Unifesspa (5º período) e bolsista de 
-  Iniciação Tecnológica e Industrial do CNPq. Atuo em pesquisa aplicada nas áreas 
-  de biocombustíveis, motores de combustão interna, inspeção não destrutiva, 
+description: >-
+  Graduando em Engenharia Mecânica pela Unifesspa (5º período) e bolsista de
+  Iniciação Tecnológica e Industrial do CNPq. Atuo em pesquisa aplicada nas áreas
+  de biocombustíveis, motores de combustão interna, inspeção não destrutiva,
   sistemas eletromecânicos, modelagem 3D e manutenção industrial.
 
-# Coloque sua foto na pasta /assets/images/profile-image/ e ajuste o nome do arquivo abaixo
-profile_image: ./assets/images/profile-image/Retrato profissional em escritório moderno.png
+# Foto de perfil (já renomeada sem espaços para evitar erros no navegador)
+profile_image: /assets/images/profile-image/wilson-rocha.png
 
-# Link do seu currículo
-# Coloque o PDF na pasta /assets/resume/ ou cole o link público do Google Drive
+# Currículo em PDF (já adicionado na pasta assets/resume/)
 resume-url: /assets/resume/Curriculo_Wilson_Rocha.pdf
 
-# Links externos (deixe em branco os que você não quiser mostrar)
+# Links externos (deixe em branco os que não quiser exibir)
 external-links:
   linkedin: wilson-rosa-da-rocha-840153337
-  github: wilsonrocha9102-cell # <-- Troque pelo seu usuário do GitHub
+  github: wilsonrocha9102-cell
   stackoverflow:
   medium:
   x-twitter:
   threads:
-  instragram:
+  instagram:
   youtube:
   discord:
   bluesky:
 
-# Seção de Habilidades (indentação corrigida para o Jekyll ler corretamente)
+# Habilidades organizadas por categoria
 skills:
-  - category: Modelagem 3D & Simulação
+  - category: Modelagem 3D & CAD
     tools:
       - Fusion 360
       - AutoCAD
@@ -66,11 +65,12 @@ skills:
       - Liderança e Gestão de Equipes
       - Melhoria Contínua
 
-# Formulário de Contato (crie uma conta grátis em formspree.io e cole sua chave aqui)
-formspree-key: https://formspree.io/f/{8-digit key}
+# Formulário de Contato (Formspree)
+# Coloque APENAS o código de 8 dígitos gerado em formspree.io (ex: xkndqwer)
+formspree-key: ""
 
-# Tema ativo (cores do site)
-colors: # Tema básico (azul e branco)
+# Tema Ativo: Padrão Azul e Branco
+colors:
   text: "#1a1c20"
   border: "#ddd"
   link: "#4a76ee"
@@ -80,12 +80,15 @@ colors: # Tema básico (azul e branco)
 
 
 #########################################################################################################
-# Build settings for the site. Editing the below may cause the site to malfunction.
+# Configurações de build do Jekyll (não alterar abaixo sem necessidade)
 
 collections:
   projects:
     output: true
     permalink: /projects/:path/
+  cads:
+    output: true
+    permalink: /cads/:path/
 
 markdown: kramdown
 highlighter: rouge
@@ -105,3 +108,4 @@ plugins:
 
 include:
 - _projects
+- _cads
